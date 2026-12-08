@@ -6,8 +6,7 @@ export class SignupPage {
         this.usernamefield = page.locator('#sign-username')
         this.passwordfield = page.locator('#sign-password')
         this.signupbutton = page.locator("//button[text()='Sign up']")
-        this.closebutton = page.locator("#signInModal button.btn-secondary")//id+tag+class combination becaz matching two more elements
-
+        this.closebutton = page.locator("#signInModal button.btn-secondary")
     }
     async urlnavigation() {
         await this.page.goto("https://www.demoblaze.com/")
